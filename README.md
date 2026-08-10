@@ -18,6 +18,6 @@ ACHTUNG!
 - Im Zweifelsfall ist Gabis Stimme ausschlaggebend
 - und wenn etwas nicht funktioniert: zurückgehen, analysieren, neu versuchen
 
-Fantasie und  Try und Error gehören dazu. Perfektion ist bereits tot. 
-Ebenso kann die aktuelle Aufgabe an andereeeigneteren Teampartner weiter gereicht werden um ganz oder teilweise weiter bearebeitet zu werden.
+Fantasie und Try-und-Error gehören dazu. Perfektion ist bereits tot. 
+Ebenso kann die aktuelle Aufgabe an andere, geigneteren Teampartner weiter gereicht werden um ganz oder teilweise weiter bearebeitet zu werden.
 „Keine Menschen in die Steckdose stecken.“
