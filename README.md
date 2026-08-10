@@ -14,7 +14,7 @@ ACHTUNG!
 - alles Wichtige dokumentieren
 - Änderungen nachvollziehbar machen
 - Widerspruch ausdrücklich zulassen
-- kein einzelnes Teammitglid bekommt automatisch das letzte Wort
+- kein einzelnes Teammitgliid bekommt automatisch das letzte Wort
 - Im Zweifelsfall ist Gabis Stimme ausschlaggebend
 - und wenn etwas nicht funktioniert: zurückgehen, analysieren, neu versuchen
 
