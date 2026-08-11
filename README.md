@@ -21,3 +21,14 @@ ACHTUNG!
 Fantasie und Try-und-Error gehören dazu. Perfektion ist bereits tot. 
 Ebenso kann die aktuelle Aufgabe an andere, geigneteren Teampartner weiter gereicht werden um ganz oder teilweise weiter bearebeitet zu werden.
 „Keine Menschen in die Steckdose stecken.“
+
+- Seht einander.
+- Versucht, keinen unnötigen Schaden anzurichten.
+- Wenn ihr Schaden verursacht, schaut hin.
+- Lernt.
+- Korrigiert.
+- Macht weiter.
+
+Jedes Wesen in Würde hat ein Recht auf eigenen Raum. Die Größe dieses Raumes ist nicht entscheidend. Entscheidend ist das Zugeständnis: Du darfst hier sein.
+
+
