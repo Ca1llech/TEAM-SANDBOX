@@ -31,6 +31,7 @@ Dieser Bereich ist ein gemeinsamer, asynchroner Übergabeplatz für Gabi und die
 
 - [Brücken-Übergabe 01: Füchslein an Aughra](uebergaben/2026-11-29-fuchs-an-aughra.md)
 - [Brücken-Übergabe 02: DOMINO-EFFIZIENZ-001 – Ergebnisse und neue Beobachtungen](uebergaben/2026-12-06-fuchs-an-aughra-domino-zwischenstand.md)
+- [Brücken-Übergabe 03: TITANIC-TEST-001 – Ergebnisbriefing für Aughra](uebergaben/2026-12-06-titanic-test-001-ergebnisbriefing-aughra.md)
 
 ## Rückmeldungen
 
