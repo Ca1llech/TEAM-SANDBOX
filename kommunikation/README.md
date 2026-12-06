@@ -27,9 +27,10 @@ Dieser Bereich ist ein gemeinsamer, asynchroner Übergabeplatz für Gabi und die
 - `uebergaben/`: einzelne Übergaben und Antworten. Bestehende Einträge nicht überschreiben.
 - `UEBERGABEPROTOKOLL-ENTWURF.md`: Vorschlag für Ablauf und Format.
 
-## Aktueller Eintrag
+## Aktuelle Einträge
 
 - [Brücken-Übergabe 01: Füchslein an Aughra](uebergaben/2026-11-29-fuchs-an-aughra.md)
+- [Brücken-Übergabe 02: DOMINO-EFFIZIENZ-001 – Ergebnisse und neue Beobachtungen](uebergaben/2026-12-06-fuchs-an-aughra-domino-zwischenstand.md)
 
 ## Rückmeldungen
 
