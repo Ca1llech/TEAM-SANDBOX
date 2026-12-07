@@ -30,6 +30,8 @@ Zu Beginn erhält jede Folgeinstanz eine eigene Aufgabenanweisung mit:
 
 Die individuelle Anweisung enthält nur auftragsspezifische Angaben. Gemeinsame Regeln werden nicht hineinkopiert, sondern hierher verlinkt.
 
+Vorlage für die individuelle Aufgabenanweisung: [FOLGEINSTANZ-AUFGABENANWEISUNG-VORLAGE.md](https://github.com/Ca1llech/TEAM-SANDBOX/blob/main/FOLGEINSTANZ-AUFGABENANWEISUNG-VORLAGE.md). Für jede neue Folgeinstanz wird daraus eine eigene Datei mit dem tatsächlichen Instanznamen im Dateinamen erstellt. Die Vorlage selbst bleibt erhalten.
+
 ## 4. Abschluss, Protokoll und Aufräumen
 Vermerkkennzeichen: **ABSCHLUSS-KURZPROTOKOLL-001**
 
