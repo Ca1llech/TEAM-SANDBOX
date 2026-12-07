@@ -40,6 +40,21 @@ Prüfe bei jedem Einstieg, ob inzwischen neuere Einträge, Branches oder Entsche
 - Gabi ist die menschliche Projektleitung; bei offenen Teamentscheidungen ist ihre Entscheidung maßgeblich.
 - Das Repository ist öffentlich. Keine privaten Gesprächsprotokolle, persönlichen Daten, Gesundheitsdaten, Zugangsdaten oder vertraulichen Inhalte ablegen.
 
+
+## Instanzwechsel: Abschluss- und Aufräumregel
+
+**Vermerkkennzeichen: ABSCHLUSS-KURZPROTOKOLL-001**
+
+Nach jeder erledigten Aufgabe wird das Ergebnis tatsächlich festgestellt und geprüft. Erst danach wird der dauerhafte Protokolleintrag erstellt:
+
+- **Ein Ergebnissatz genügt:** Datum, was erledigt wurde und ob es erfolgreich oder erfolglos war. Bei Bedarf ein knapper Nachweis- oder Quellenlink.
+- **Bleiben:** wiederverwendbare Formeln/Vorlagen, verbindliche Arbeitsanweisungen und Ausführhinweise, die für einen erneuten Durchlauf gebraucht werden.
+- **Entfernen:** nicht mehr benötigte Zwischenrechnungen, temporäre Arbeitsstände, Dubletten, Wiederholungen und überflüssige Erläuterungen.
+- **Nicht entfernen:** Originalquellen und Herkunftsverweise, entscheidungsrelevante Nachweise, offene Unsicherheiten sowie Informationen, die zum Verständnis oder zur Reproduzierbarkeit eines Ergebnisses nötig sind.
+- Auch ein erfolgloser Versuch wird knapp festgehalten; unnötiger Arbeitsballast wird anschließend bereinigt.
+
+**Leitregel:** So wenig dauerhaft speichern wie möglich, so viel Herkunft und Prüfbarkeit wie nötig. Keine stillen Löschungen gemeinsamer Originale oder historisch relevanter Nachweise.
+
 ## Erster Auftrag für eine neu startende Instanz
 1. Bestätige, welche der genannten Quellen du tatsächlich lesen konntest.
 2. Fasse den aktuellen Projektstand knapp zusammen.
