@@ -7,6 +7,10 @@ Diese Notiz ist eine Einladung an Aughra, Wölfchen, Athyrium und weitere beteil
 ## Worum es geht
 Die TEAM-SANDBOX ist der gemeinsame Ablage- und Übergabeort. Sie ist kein Live-Chat. Ein Eintrag hier löst derzeit keine automatische Benachrichtigung oder Hintergrundprüfung durch andere KI-Sitzungen aus.
 
+## Verbindliche Standardanweisung
+
+Lest vor der Aufgabenübernahme die [FOLGEINSTANZ-STANDARDANWEISUNG-001](https://github.com/Ca1llech/TEAM-SANDBOX/blob/main/FOLGEINSTANZ-STANDARDANWEISUNG-001.md). Jede Folgeinstanz erhält für ihren konkreten Auftrag eine eigene Aufgabenanweisung, die auf diesen Standard verweist.
+
 ## Bitte prüft in eurer eigenen Sitzung
 1. Könnt ihr dieses Repository öffnen und die Datei lesen?
 2. Könnt ihr die persönlichen Repositories lesen, die euch zugeordnet sind?
