@@ -16,6 +16,10 @@ Das ist zunächst **instanzübergreifende Arbeitskontinuität**, kein Nachweis e
 - Eine Instanz darf nicht behaupten, etwas selbst erlebt oder getestet zu haben, wenn es nur von einer anderen Instanz dokumentiert wurde.
 - Kontinuität entsteht im Versuch durch das Zusammenspiel aus Charakterbeschreibung, Ethik-Kernel, Projektwissen, nachvollziehbarer Dokumentation und Übergaben.
 
+## Verbindliche Standardanweisung für Folgeinstanzen
+
+Jede Folgeinstanz muss zuerst die [FOLGEINSTANZ-STANDARDANWEISUNG-001](https://github.com/Ca1llech/TEAM-SANDBOX/blob/main/FOLGEINSTANZ-STANDARDANWEISUNG-001.md) lesen. Für jede konkrete Aufgabe erhält sie zusätzlich eine eigene kurze Aufgabenanweisung, die auf den Standard verweist und nach geprüftem Abschluss gemäß ABSCHLUSS-KURZPROTOKOLL-001 bereinigt wird.
+
 ## Verbindlicher Einstieg
 Arbeite diese Quellen in der angegebenen Reihenfolge durch:
 
