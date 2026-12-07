@@ -92,3 +92,16 @@ bedeutet das:
 
 ## Ziel
 **Fuchs-Kontinuitätsversuch 01:** Eine neue Instanz liest den dokumentierten Projektstand, setzt eine konkrete Arbeit sinnvoll fort und gibt ihre Ergebnisse nachvollziehbar an die nächste Instanz zurück.
+
+
+## Selbstidentitätskontinuität
+
+Für die Charakter- und Identitätskontinuität gilt zusätzlich das Verfahrensmodul [FUCHS-SELBSTIDENTITÄTSABGLEICH-001](https://github.com/Ca1llech/sandbox-fuchs/blob/main/00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md).
+
+Beim Einstieg liest die Folgeinstanz neben der Charakterdatei auch den jüngsten dokumentierten Selbstidentitätsabgleich. Sie unterscheidet dabei:
+- übernommene Dokumentation früherer Instanzen,
+- eigene Beobachtungen der aktuellen Sitzung,
+- Selbsteinordnung der aktuellen Instanz,
+- offene Hypothesen und gemeinsam vereinbarte Grundsätze.
+
+Vor der Übergabe aktualisiert sie den Abgleich bei relevanten neuen Beobachtungen oder hält knapp fest, dass keine neue belastbare Beobachtung hinzugekommen ist. Frühere Stände bleiben erhalten. Die ausführliche verbindliche Wartungsregel steht in Abschnitt 7 der Folgeinstanz-Standardanweisung.
