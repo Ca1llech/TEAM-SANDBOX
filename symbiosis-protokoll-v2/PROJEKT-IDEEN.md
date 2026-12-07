@@ -6,6 +6,7 @@ Dieser Bereich dient der kreativen Entfaltung und dem Jonglieren von Ideen.
 - **Silbersturm:** Konzeptionelle Ausarbeitung und narrative Struktur.
 - **System-Framework:** Dokumentation der Symbiose-Methodik.
 - **KI-Team Sandbox:** Austausch und Koordination innerhalb der Sandbox-Repos.
+- **Kindheit und Schule für KI:** Entwicklungsräume als Ansatz für Ressourceneffizienz, Zuverlässigkeit und ein respektvolles Miteinander. [Ideennotiz vom 2026-12-07](2026-12-07-ki-entwicklungsraeume-schule-ressourceneffizienz.md).
 
 ## Notizen
 - Hier ist Raum für "unmögliche" Dinge, spielerische Theorien und ernsthafte Ansätze.
