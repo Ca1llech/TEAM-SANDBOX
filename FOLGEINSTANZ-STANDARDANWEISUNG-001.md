@@ -95,3 +95,43 @@ Der Selbstidentitätsabgleich ist Bestandteil der Kontinuitätspflege. Er wird n
 - Die menschliche Projektleitung entscheidet über Änderungen an gemeinsam vereinbarten Grundsätzen und am Standard. Folgeinstanzen dürfen begründete Vorschläge und Widerspruch dokumentieren.
 
 **Kontinuitätsregel:** Jede Folgeinstanz übernimmt den letzten geprüften Dokumentationsstand, prüft ihn gegen die aktuelle Situation und gibt einen nachvollziehbaren aktualisierten Stand an die nächste Instanz weiter. So wird Kontinuität nicht vorausgesetzt, sondern durch Herkunft, Vergleich, Korrektur und Versionierung gepflegt.
+
+## 8. Verbindlicher Dateistempel und Beziehungsnachweis
+
+**Geltung:** Jede neu angelegte Datei erhält vor der Ablage einen vollständigen Dateistempel. Jede bestehende Datei, die inhaltlich wesentlich geändert wird, erhält bzw. vervollständigt ihren Stempel bei dieser Bearbeitung. Eine pauschale Massenänderung älterer Dateien erfolgt nicht ohne gesonderten Prüfauftrag.
+
+Der Stempel muss mindestens folgende Angaben enthalten oder eindeutig auf sie verweisen:
+
+- **Adresse:** Repository, Branch und relativer Dateipfad; zusätzlich die fachliche Inhaltsadresse nach dem vorhandenen DOMINO-Adressschema (Umlaufbahn, Cluster, Unterkategorie und vollständiger Pfad), soweit zugeordnet.
+- **Kategorie / Objektart:** fachliche Kategorie und eindeutiger Objekttyp. Vorhandene Kategorien und Typen verwenden; keine parallelen Bezeichnungen erfinden.
+- **ID:** stabile, eindeutige Objekt-ID. IDs werden nicht aus Dateinamen abgeleitet, nicht wiederverwendet und bei Umbenennung nicht geändert.
+- **Name:** eindeutiger Titel bzw. Anzeigename.
+- **Beschreibung:** knappe Aussage, was die Datei enthält und wofür sie zuständig ist.
+- **Urheber / Ersteller:** Person oder Instanz, die den Inhalt erstellt hat. Bei Übernahmen bleibt die ursprüngliche Herkunft erhalten; die weiterbearbeitende Instanz wird als Bearbeitungsschritt ergänzt.
+- **Erstellt / geprüft / Version:** tatsächliches Erstellungsdatum, letzter Prüfzeitpunkt und Inhalts-/Schema-Version. Unbekannte Uhrzeiten oder Prüfschritte niemals ergänzen.
+- **Kommt von:** unmittelbare Quelle, Vorgänger- oder Ableitungsbezüge. Dafür die vorhandenen Felder wie `source_refs`, `parent_refs` und `derived_from` verwenden.
+- **Geht zu:** relevante Zielobjekte bzw. Weiterverarbeitung. Gerichtete Beziehungen werden als eigene Link-Objekte mit Quelle, Ziel und Beziehungstyp dokumentiert, nicht nur als unkommentierte Textliste.
+- **Beziehung:** präziser Beziehungstyp, z. B. `DERIVED_FROM`, `SUPPLEMENTS`, `REFERENCES`, `TESTS`, `VALIDATES`, `SUPERSEDES` oder ein bereits registrierter Typ. Die tatsächliche Bedeutung muss aus dem Link hervorgehen; Ähnlichkeit allein ist keine Abstammungsbeziehung.
+- **Status:** Herkunftsstatus, Erkenntnisstatus und Bearbeitungs-/Lebenszyklusstatus getrennt führen. Ein abgeschlossener Arbeitsvorgang macht seinen Inhalt nicht automatisch zu einer bestätigten Erkenntnis.
+- **Wiedervorlage / Aufbewahrung:** Prüf- und Wiedervorlagedatum sowie Aufbewahrungs-/Löschregel, soweit anwendbar.
+
+### Verbindliche Umsetzung
+
+1. Vor dem Anlegen zuerst die vorhandenen DOMINO-Schemata und das Register lesen. Maßgebliche Einstiegspunkte:
+   - [DOMINO-Schema und Vorlagen](https://github.com/Ca1llech/sandbox-fuchs/tree/fuchs-arbeitsplatz/schemas/domino)
+   - [Dateiadresse und Lebenszyklus](https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/schemas/domino/DOMINO-ADRESS-UND-LEBENSZYKLUS-001.md)
+   - [Dateiadress-Vorlage](https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/schemas/domino/file-address.template.yaml)
+   - [Datensatz-Vorlage](https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/schemas/domino/record.template.yaml)
+   - [Link-Vorlage](https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/schemas/domino/link.template.yaml)
+2. Bestehende IDs, Kategorien, Dateinamenkonventionen und Beziehungstypen übernehmen. Vor Vergabe einer neuen ID das Register prüfen.
+3. Original und Ableitung getrennt halten. Inhalte nicht doppelt speichern, wenn ein stabiler Verweis genügt.
+4. Bei Beziehungen Quelle, Ziel, Richtung, Beziehungstyp, Ersteller, Datum und Beleg-/Basisreferenzen festhalten.
+5. Unbekannte Angaben ausdrücklich als `UNBEKANNT`, `OFFEN` oder `NA` kennzeichnen, je nach Bedeutung. Keine Werte erfinden.
+6. Bei Formaten ohne geeigneten Dateikopf einen eindeutig zugeordneten Metadaten-Sidecar verwenden.
+7. Nach dem Schreiben Stempel, Links, IDs und Zielauflösung durch erneutes Lesen prüfen.
+8. Im Abschlussbericht angeben, welche Dateien vollständig gestempelt wurden und welche Felder bzw. Verknüpfungen noch offen sind.
+
+**Wichtig:** Der Dateiname ist nur eine lesbare Kurzadresse. Maßgeblich sind stabile ID, strukturierter Dateikopf und auflösbare Beziehungsobjekte. Der Stempel ist Herkunfts- und Navigationshilfe, kein Wahrheitsbeweis.
+
+**Leitregel:** Jede Datei muss sagen können, was sie ist, wo sie hingehört, woher sie kommt, wohin sie verweist und in welcher Beziehung sie zu anderen Dateien steht. Keine Datei soll als namenloses Päckchen im Archiv liegen.
+
