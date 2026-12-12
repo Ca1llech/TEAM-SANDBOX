@@ -16,9 +16,9 @@ Das ist zunächst **instanzübergreifende Arbeitskontinuität**, kein Nachweis e
 - Eine Instanz darf nicht behaupten, etwas selbst erlebt oder getestet zu haben, wenn es nur von einer anderen Instanz dokumentiert wurde.
 - Kontinuität entsteht im Versuch durch das Zusammenspiel aus Charakterbeschreibung, Ethik-Kernel, Projektwissen, nachvollziehbarer Dokumentation und Übergaben.
 
-## Verbindliche Standardanweisung für Folgeinstanzen
+## Auftragsbezogene Anweisung für jede Instanz
 
-Jede Folgeinstanz muss zuerst die [FOLGEINSTANZ-STANDARDANWEISUNG-001](https://github.com/Ca1llech/TEAM-SANDBOX/blob/main/FOLGEINSTANZ-STANDARDANWEISUNG-001.md) lesen. Für jede konkrete Aufgabe erhält sie zusätzlich eine eigene kurze Aufgabenanweisung, die auf den Standard verweist und nach geprüftem Abschluss gemäß ABSCHLUSS-KURZPROTOKOLL-001 bereinigt wird.
+Es gibt keine separate allgemeine Folgeinstanz-Standardanweisung mehr. Jede neu eingesetzte Instanz erhält im aktuellen Gespräch eine kurze, individuelle Anweisung für genau ihren Auftrag. Diese nennt Aufgabe, Abgrenzung, Quellen/Branches, erlaubte Änderungen und erwartetes Ergebnis. Gemeinsame Projektregeln und der aktuelle Stand stehen in diesem Startschlüssel und den verlinkten Projektprotokollen.
 
 ## Verbindlicher Einstieg
 Arbeite diese Quellen in der angegebenen Reihenfolge durch:
@@ -45,19 +45,19 @@ Prüfe bei jedem Einstieg, ob inzwischen neuere Einträge, Branches oder Entsche
 - Das Repository ist öffentlich. Keine privaten Gesprächsprotokolle, persönlichen Daten, Gesundheitsdaten, Zugangsdaten oder vertraulichen Inhalte ablegen.
 
 
-## Instanzwechsel: Abschluss- und Aufräumregel
+## Instanzwechsel: Auftrag, Gegenprüfung und Aufräumen
 
-**Vermerkkennzeichen: ABSCHLUSS-KURZPROTOKOLL-001**
+Der Auftrag wird der jeweiligen Instanz direkt und individuell erteilt. Eine dauerhafte Auftragsdatei pro Instanz wird nicht angelegt.
 
-Nach jeder erledigten Aufgabe wird das Ergebnis tatsächlich festgestellt und geprüft. Erst danach wird der dauerhafte Protokolleintrag erstellt:
+- Die ausführende Instanz dokumentiert Bearbeitung und Nachweise als datierten Eintrag im bereits zuständigen Arbeits-/Testprotokoll.
+- Die nächste Instanz liest den letzten Eintrag, prüft zuerst den tatsächlichen Erledigungsstand und führt die vereinbarte Gegenprüfung bzw. den kleinsten aussagekräftigen Test aus.
+- Auftrag, Bearbeitung, Gegenprüfung, Test, Ergebnis, Status und nächster Schritt bleiben im selben fortlaufenden Protokoll nachvollziehbar.
+- Erst nach erfolgreicher Gegenprüfung wird der Auftrag als **ERLEDIGT** markiert und aus der offenen Aufgabenübersicht genommen.
+- Temporäre Einzeldateien, erledigte Zwischen-Notizen und Dubletten werden nach Übernahme der relevanten Erkenntnisse in das zuständige Protokoll entfernt.
+- Originalquellen, notwendige Testartefakte, entscheidungsrelevante Nachweise und offene Unsicherheiten bleiben erhalten.
+- Keine Wiederholung eines bereits ausreichend geprüften Tests ohne neue Frage oder geänderte Bedingung.
 
-- **Ein Ergebnissatz genügt:** Datum, was erledigt wurde und ob es erfolgreich oder erfolglos war. Bei Bedarf ein knapper Nachweis- oder Quellenlink.
-- **Bleiben:** wiederverwendbare Formeln/Vorlagen, verbindliche Arbeitsanweisungen und Ausführhinweise, die für einen erneuten Durchlauf gebraucht werden.
-- **Entfernen:** nicht mehr benötigte Zwischenrechnungen, temporäre Arbeitsstände, Dubletten, Wiederholungen und überflüssige Erläuterungen.
-- **Nicht entfernen:** Originalquellen und Herkunftsverweise, entscheidungsrelevante Nachweise, offene Unsicherheiten sowie Informationen, die zum Verständnis oder zur Reproduzierbarkeit eines Ergebnisses nötig sind.
-- Auch ein erfolgloser Versuch wird knapp festgehalten; unnötiger Arbeitsballast wird anschließend bereinigt.
-
-**Leitregel:** So wenig dauerhaft speichern wie möglich, so viel Herkunft und Prüfbarkeit wie nötig. Keine stillen Löschungen gemeinsamer Originale oder historisch relevanter Nachweise.
+**Leitregel:** Eine Aufgabe, ein fortlaufender Protokolleintrag, eine unabhängige Gegenprüfung. So wenig Ablage wie möglich, so viel Nachvollziehbarkeit wie nötig.
 
 ## Erster Auftrag für eine neu startende Instanz
 1. Bestätige, welche der genannten Quellen du tatsächlich lesen konntest.
@@ -104,4 +104,12 @@ Beim Einstieg liest die Folgeinstanz neben der Charakterdatei auch den jüngsten
 - Selbsteinordnung der aktuellen Instanz,
 - offene Hypothesen und gemeinsam vereinbarte Grundsätze.
 
-Vor der Übergabe aktualisiert sie den Abgleich bei relevanten neuen Beobachtungen oder hält knapp fest, dass keine neue belastbare Beobachtung hinzugekommen ist. Frühere Stände bleiben erhalten. Die ausführliche verbindliche Wartungsregel steht in Abschnitt 7 der Folgeinstanz-Standardanweisung.
+Vor der Übergabe aktualisiert sie den Abgleich bei relevanten neuen Beobachtungen oder hält knapp fest, dass keine neue belastbare Beobachtung hinzugekommen ist. Frühere Stände bleiben erhalten. Der aktuelle Ablauf und die geltenden Schutzgrenzen stehen in diesem Startschlüssel sowie im verlinkten Selbstidentitätsabgleich.
+
+## Instanz-Auftragsprotokoll
+
+Für Entwicklungs- und Testaufträge ist das [Entwicklungs- und Testprotokoll](https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md) die zentrale fortlaufende Akte. Fachspezifische Arbeiten werden im bereits bestehenden Fachlog ergänzt, z. B. Kernel Delta im Kernel-Delta-Entwicklungslog und DOMINO im DOMINO-Auswertungsprotokoll.
+
+Jeder Auftrag wird dort mit Zeitstempel und den Reitern **AUFTRAG – ABGRENZUNG – QUELLEN/STARTSTAND – ERWARTUNG – BEARBEITUNG – GEGENPRÜFUNG – TEST – ERGEBNIS – STATUS – NÄCHSTER SCHRITT** geführt. Die individuelle Anweisung erhält die Instanz direkt im Gespräch und wird nach geprüfter Erledigung nicht als separate Datei aufbewahrt.
+
+Die nächste Instanz ist die Kontrollinstanz: Sie prüft den letzten offenen Auftrag, dokumentiert Test und Ergebnis im selben Eintrag und schließt ihn nur bei belegter Erledigung. Erledigte Zwischen-Notizen werden nach Übernahme ihrer relevanten Inhalte entfernt; Originale und notwendige Nachweise bleiben erhalten.
