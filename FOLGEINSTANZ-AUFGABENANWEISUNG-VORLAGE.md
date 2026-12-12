@@ -45,3 +45,8 @@ Für jede im Auftrag neu angelegte oder wesentlich geänderte Datei:
 
 Im Abschluss ausdrücklich nennen: gestempelte Dateien, geprüfte Beziehungen, offene oder nicht auflösbare Referenzen.
 
+## Branchprüfung
+- Standard-Branch geprüft: [ja/nein, Branchname]
+- Aktive Arbeitsbranches geprüft: [Branchnamen]
+- Nicht zugängliche oder nicht geprüfte Branches: [Angabe]
+- Bestandsaussagen im Abschluss gelten ausschließlich für die tatsächlich geprüften Branches und Pfade.
