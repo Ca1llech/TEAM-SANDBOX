@@ -32,3 +32,16 @@ Nach tatsächlicher Prüfung:
 2. Nachweis/Quellenlink ergänzen, soweit nötig.
 3. Diese individuelle Aufgabenanweisung und entbehrliche temporäre Arbeitsdateien gemäß ABSCHLUSS-KURZPROTOKOLL-001 entfernen.
 4. Standard, wiederverwendbare Vorlagen, Originalquellen und notwendige Nachweise erhalten.
+
+## Dateistempel und Verknüpfungen
+Für jede im Auftrag neu angelegte oder wesentlich geänderte Datei:
+- Dateistempel gemäß Abschnitt 8 der Folgeinstanz-Standardanweisung anlegen bzw. vervollständigen.
+- Adresse, Kategorie/Objektart, stabile ID, Name und Beschreibung angeben.
+- Urheber/Herkunft sowie „kommt von“ und „geht zu“ nachvollziehbar dokumentieren.
+- Beziehungstypen über die vorhandenen DOMINO-Linkobjekte abbilden; keine Inhaltskopien als Ersatz für Links.
+- Erkenntnis-, Herkunfts- und Bearbeitungsstatus getrennt halten.
+- Fehlende Angaben als offen/unbekannt kennzeichnen.
+- Nach dem Schreiben Datei und Referenzen erneut lesen und prüfen.
+
+Im Abschluss ausdrücklich nennen: gestempelte Dateien, geprüfte Beziehungen, offene oder nicht auflösbare Referenzen.
+
