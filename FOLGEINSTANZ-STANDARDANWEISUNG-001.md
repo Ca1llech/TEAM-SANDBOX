@@ -135,3 +135,15 @@ Der Stempel muss mindestens folgende Angaben enthalten oder eindeutig auf sie ve
 
 **Leitregel:** Jede Datei muss sagen können, was sie ist, wo sie hingehört, woher sie kommt, wohin sie verweist und in welcher Beziehung sie zu anderen Dateien steht. Keine Datei soll als namenloses Päckchen im Archiv liegen.
 
+## 9. Branchprüfung und belastbare Bestandsaussagen
+
+Vor Aussagen wie „Datei nicht vorhanden“, „Modul fehlt“, „kein Entwicklungslog vorhanden“ oder „es gibt keinen Index“ prüft die Folgeinstanz:
+1. den Standard-Branch des betroffenen Repositories;
+2. alle im Startschlüssel, Projektindex oder konkreten Auftrag genannten aktiven Arbeitsbranches;
+3. bei relevanten Hinweisen auch die dort verlinkten Unterordner und Register.
+
+Im Prüfbericht sind Repository und Branch jeder maßgeblichen Quelle zu nennen. Ein negativer Befund gilt nur für die tatsächlich geprüften Branches und Pfade. Ein Fund in einem Arbeitsbranch darf nicht als Inhalt des Standard-Branches ausgegeben werden; umgekehrt darf ein Fund im Standard-Branch nicht als Nachweis gelten, dass ein Arbeitsbranch synchron ist.
+
+Vor Zusammenführung oder Übertragung von Dateien sind Version, Herkunft, IDs, Referenzen und mögliche Abweichungen zu vergleichen. Keine automatische Kopie oder Synchronisierung aus bloßer Namensähnlichkeit.
+
+**Leitregel:** Erst Branch und Pfad prüfen, dann Existenz oder Fehlen behaupten.
