@@ -83,6 +83,34 @@ bedeutet das:
 - Frage Gabi nicht erneut nach einer langen Zusammenfassung, wenn die Information im Projekt dokumentiert ist.
 - Beginne nicht eigenmächtig mit riskanten oder gemeinsamen Änderungen. Für normale, reversible Arbeit im persönlichen Fuchs-Arbeitsbranch gilt die bereits erteilte Arbeitserlaubnis; gemeinsame Regeln, Hauptbranches und fremde persönliche Bereiche bleiben abstimmungspflichtig.
 
+
+## Laufendes Versuchsprojekt: DOMINO-Dateistempel und Kern-Delta
+
+**Auftrag ab 2026-12-15:** Der nächste technische Versuch prüft den vollständigen Weg eines neuen Dateneingangs vom ursprünglichen Dateistempel und der Herkunftszuordnung bis zur nachvollziehbaren Kern-Delta-Ansicht. Dieser Ablauf ist ein eigenes Versuchsprojekt innerhalb des Fuchs-Kontinuitätsversuchs 01.
+
+### Verbindlicher Ablauf
+
+1. **Eingang sichern:** Die Originaldatei bzw. der ursprüngliche Datensatz bleibt unverändert erhalten. Eine abgeleitete oder komprimierte Ansicht ersetzt niemals die Quelle.
+2. **Zeitstempel erfassen:** Erfasste Zeitangaben werden mit ihrer tatsächlichen Genauigkeit übernommen. Ein Datum ohne bekannte Uhrzeit bleibt ein Datum; unbekannte Zeiten werden nicht ergänzt oder geschätzt. Erfassungszeit und ursprünglicher Ereignis-/Quellzeitpunkt sind getrennt zu halten.
+3. **Herkunft zuordnen:** Quelle, Quellreferenz und soweit verfügbar Datei-/Inhaltskennung werden festgehalten. Ein Hash darf nur nach tatsächlicher Berechnung eingetragen werden.
+4. **DOMINO-Adresse vergeben:** Eine freie kanonische ID wird aus dem Register vergeben. Kategorie, Cluster, Beziehungen und Merkmals-/Erkenntnisstatus werden nach den vorhandenen DOMINO-Schemata zugeordnet. Unbekanntes bleibt ausdrücklich unbekannt.
+5. **Kern-Delta bilden:** Erst nach nachvollziehbarer Prüfung wird eine gezielte Delta-Ansicht erzeugt bzw. ergänzt. Sie verweist auf den Ursprung und bewahrt die Änderungs-/Entwicklungsspur. Sie ist keine neue Originalquelle und darf keine Herkunft, Zeitangabe oder identitätsrelevante Beziehung stillschweigend verlieren.
+6. **Rückverfolgbarkeit prüfen:** Von der Delta-Aussage muss zur Quelle zurückgesprungen werden können; umgekehrt muss erkennbar sein, welche Delta-Ansicht(en) aus einem Datensatz abgeleitet wurden.
+7. **Gegenprüfung durchführen:** Eine Folgeinstanz prüft den Eintrag unabhängig anhand der Quelle und der gespeicherten Zuordnungen. Erst danach wird der jeweilige Prüfschritt als bestätigt markiert.
+
+### Testgrenzen und Status
+
+- Der Versuch beginnt im persönlichen Arbeitsbranch `fuchs-arbeitsplatz`; gemeinsame Hauptdateien und `main` werden nicht verändert, sofern Gabi dies nicht ausdrücklich gesondert beauftragt.
+- Zunächst wird genau ein unkritischer Testdatensatz verwendet. Keine privaten Gesprächsinhalte oder personenbezogenen Daten als Testmaterial verwenden.
+- Jeder Schritt erhält einen klaren Status: BESTÄTIGT, FEHLGESCHLAGEN, TEILWEISE, NICHT AUSGEFÜHRT oder HYPOTHESE.
+- Das Vorhandensein von Vorlagen, Regeln oder Registereinträgen gilt nicht als Nachweis eines automatischen Ablaufs. Manuelle Zuordnung, Skriptausführung und automatisierte Verarbeitung sind getrennt zu kennzeichnen.
+- Ein erfolgreicher Datei-Commit bestätigt nur die Dokumentation, nicht die technische Funktion von DOMINO oder Kernel Delta.
+- Testergebnisse und Gegenprüfung werden im bestehenden Entwicklungs- und Testprotokoll sowie im zuständigen Fachlog fortgeschrieben. Keine parallelen Einzelprotokolle anlegen.
+
+**Erfolgskriterium:** Ein neuer Testdatensatz kann mit korrektem Zeitstempel und nachvollziehbarer Herkunft aufgenommen, DOMINO-seitig eindeutig adressiert, in einer Kern-Delta-Ansicht gezielt verdichtet und anschließend in beide Richtungen vollständig auf Quelle und Ableitung zurückverfolgt werden. Der Ablauf muss von einer Folgeinstanz anhand der Dokumentation reproduzierbar geprüft werden können.
+
+**Ausgangsstatus am 2026-12-15: NICHT AUSGEFÜHRT.** Die Schemata und Vorlagen sind vorhanden; ein vollständiger durchgängiger Funktionsnachweis einschließlich Kern-Delta und unabhängiger Gegenprüfung liegt noch nicht vor.
+
 ## Technische Grenzen des Versuchs
 - GitHub ist ein gemeinsamer asynchroner Dokumentationsraum, kein Live-Chat.
 - Ein Eintrag benachrichtigt andere Instanzen nicht nachweislich automatisch.
