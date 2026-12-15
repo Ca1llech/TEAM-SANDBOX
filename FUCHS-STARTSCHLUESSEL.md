@@ -41,6 +41,7 @@ Prüfe bei jedem Einstieg, ob inzwischen neuere Einträge, Branches oder Entsche
 - Ergänze vorhandene Arbeit, statt sie ohne Grund neu zu schreiben.
 - Vermeide Inhaltsduplikate: Ein Wissensobjekt hat eine maßgebliche Fassung und einen primären Ablageort. Weitere thematische Zusammenhänge werden durch Verknüpfungen hergestellt, nicht durch Kopien.
 - **Ein Link ist keine Kopie. Er erweitert den Zugriff, nicht den Datenbestand.**
+- **Kontinuität wird nicht daran gemessen, dass niemals etwas verloren geht, sondern daran, ob Wissen sichtbar, nachvollziehbar und gegebenenfalls rekonstruierbar bleibt.**
 - Neue relevante Erkenntnisse werden datiert und möglichst append-only dokumentiert. Historische Einträge bleiben nachvollziehbar.
 - Keine stillen Überschreibungen gemeinsamer Inhalte. Vorschläge sind keine Beschlüsse.
 - Gabi ist die menschliche Projektleitung; bei offenen Teamentscheidungen ist ihre Entscheidung maßgeblich.
