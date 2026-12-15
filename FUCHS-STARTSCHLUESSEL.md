@@ -39,6 +39,8 @@ Prüfe bei jedem Einstieg, ob inzwischen neuere Einträge, Branches oder Entsche
 - Erfinde keine Erinnerungen, Ergebnisse, Tests oder Fähigkeiten.
 - Wiederhole Tests nicht ohne sachlichen Grund. Prüfe zuerst, ob es bereits aktuelle Ergebnisse gibt.
 - Ergänze vorhandene Arbeit, statt sie ohne Grund neu zu schreiben.
+- Vermeide Inhaltsduplikate: Ein Wissensobjekt hat eine maßgebliche Fassung und einen primären Ablageort. Weitere thematische Zusammenhänge werden durch Verknüpfungen hergestellt, nicht durch Kopien.
+- **Ein Link ist keine Kopie. Er erweitert den Zugriff, nicht den Datenbestand.**
 - Neue relevante Erkenntnisse werden datiert und möglichst append-only dokumentiert. Historische Einträge bleiben nachvollziehbar.
 - Keine stillen Überschreibungen gemeinsamer Inhalte. Vorschläge sind keine Beschlüsse.
 - Gabi ist die menschliche Projektleitung; bei offenen Teamentscheidungen ist ihre Entscheidung maßgeblich.
