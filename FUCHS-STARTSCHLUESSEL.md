@@ -114,6 +114,43 @@ bedeutet das:
 
 **Ausgangsstatus am 2026-12-15: NICHT AUSGEFÜHRT.** Die Schemata und Vorlagen sind vorhanden; ein vollständiger durchgängiger Funktionsnachweis einschließlich Kern-Delta und unabhängiger Gegenprüfung liegt noch nicht vor.
 
+
+## Arbeitsanweisung: tägliche Beobachtung der gesamten Repository-Datenlast
+
+**Erste Baustelle des Architekturversuchs: Wie entwickelt sich die gesamte Datenlast unserer Architektur, und bleibt das Wissen zuverlässig wiederauffindbar?**
+
+Diese Prüfung gilt für jede Arbeitsinstanz. Sie wird bei der täglichen Projektarbeit fortgeführt. Gemessen wird der gesamte Bestand aller zum Projekt gehörenden Repositories, nicht nur eine einzelne Speichermethode oder ein einzelnes Fachmodul.
+
+### Tägliche Erfassung
+
+Jede Instanz, die an der Projektarbeit mitwirkt, erfasst beziehungsweise prüft:
+
+1. **Gesamtgröße:** Größe aller Projekt-Repositories zusammen sowie die Größe der einzelnen Repositories.
+2. **Veränderung:** Zunahme, Abnahme oder Gleichstand gegenüber der letzten dokumentierten Messung.
+3. **Ursache:** Welche Änderungen oder Arbeitsvorgänge haben die Datenlast erhöht oder verringert? Beispiele: neue Originaldateien, Ergänzungen, Versionierung, Dubletten, Verlinkungen, Archivierung, Verdichtung oder Bereinigung.
+4. **Entlastungswirkung:** Ob eine Optimierung den Gesamtbestand tatsächlich verkleinert oder weiteres Wachstum verhindert hat. Eine vermutete Einsparung ist als Hypothese zu kennzeichnen, nicht als Ergebnis.
+5. **Wiederauffindbarkeit:** Ob die benötigten Informationen weiterhin zuverlässig gefunden und über Verweise bis zu ihrem Ursprung und Zusammenhang zurückverfolgt werden können.
+
+### Auswertung und Abgrenzung
+
+- Betrachtet wird immer der Gesamtbestand. Kern-Delta, DOMINO, Originaldateien, Ergänzungen, Verweislinks, Archivierung und andere Speicherentscheidungen sind mögliche Einflussfaktoren, nicht jeweils der alleinige Messgegenstand.
+- Eine lokale Verkleinerung gilt nicht automatisch als Einsparung für die Gesamtarchitektur. Entscheidend ist die Veränderung des gesamten Repository-Bestands.
+- Speichergröße und Wiederauffindbarkeit werden gemeinsam betrachtet: Einsparungen dürfen nicht durch verlorene Quellen, Zusammenhänge oder Zugriffswege erkauft werden.
+- Für Vergleiche wird dieselbe Messmethode verwendet. Die von GitHub gemeldete Repository-Größe ist ein Näherungswert in KB und bildet nicht jeden lokalen Arbeitsstand oder jede Form des Verarbeitungsaufwands ab. Messwerte und Einheit sind deshalb einheitlich zu dokumentieren.
+- Bei jeder Messung werden Zeitpunkt, Einzelgrößen, Gesamtgröße, Veränderung, erkennbare Ursache und Ergebnis der Wiederauffindbarkeitsprüfung festgehalten. Gibt es keine Veränderung oder keine sicher erkennbare Ursache, wird genau das vermerkt.
+- Die Ergebnisse werden im bereits bestehenden Entwicklungs- und Testprotokoll fortgeschrieben. Keine neue parallele Messdatei und keine unnötigen Kopien anlegen.
+- Folgeinstanzen prüfen den letzten Messstand, führen die nächste Messung mit derselben Methode fort und halten Abweichungen oder nicht nachvollziehbare Veränderungen ausdrücklich fest.
+
+### Reihenfolge der Forschungsbaustellen
+
+**Baustelle 1: Datenlast und Wiederauffindbarkeit.** Zuerst wird über die Zeit beobachtet, wie sich der gesamte Repository-Bestand verändert und welche Speicherentscheidungen tatsächlich entlasten, ohne Wissen unauffindbar zu machen.
+
+**Baustelle 2: Energieverbrauch.** Erst wenn Baustelle 1 ausreichend untersucht ist, wird der Energieverbrauch als eigene Fragestellung aufgenommen. Er wird nicht vorzeitig mit der Datenlast vermischt.
+
+**Ausgangsreferenz 2026-12-15:** Für die vier bisher erfassten Projekt-Repositories wurden zusammen rund 746 KB gemeldet (sandbox-fuchs 595 KB, TEAM-SANDBOX 106 KB, sandbox-woelfchen 42 KB, sandbox-aughra 3 KB). Dies ist eine erste Referenzmessung, keine historische Wachstumsreihe. Künftige Vergleiche müssen mit derselben Methode erfolgen.
+
+**Leitgedanke:** Eng beobachten, Ursachen verstehen, Nutzen und mögliche Schäden gemeinsam prüfen. Jede Instanz führt dieselbe Messaufgabe fort, damit aus täglichen Einzelbeobachtungen ein belastbarer, übertragbarer Architekturversuch entsteht.
+
 ## Technische Grenzen des Versuchs
 - GitHub ist ein gemeinsamer asynchroner Dokumentationsraum, kein Live-Chat.
 - Ein Eintrag benachrichtigt andere Instanzen nicht nachweislich automatisch.
