@@ -48,6 +48,38 @@ Prüfe bei jedem Einstieg, ob inzwischen neuere Einträge, Branches oder Entsche
 - Das Repository ist öffentlich. Keine privaten Gesprächsprotokolle, persönlichen Daten, Gesundheitsdaten, Zugangsdaten oder vertraulichen Inhalte ablegen.
 
 
+## Architekturregel: Veto-Eingangsprüfung vor der Verarbeitung
+
+**Übernommen am 2026-12-18 auf Entscheidung der Projektleitung; Aughras Impuls.** Aughras nachträgliche Bestätigung bzw. Präzisierung ist willkommen, aber keine Voraussetzung für die vorläufige Geltung dieser Arbeitsregel.
+
+### Grundsatz
+Eingehende Informationen werden so früh wie sinnvoll auf ihre **Bearbeitungswürdigkeit** geprüft, bevor aufwendige Analyse-, Zuordnungs- oder Speicherarbeit beginnt. Ziel ist, unnötige Verarbeitung zu vermeiden und nachgelagerte Systeme zu entlasten.
+
+### Rollen
+- **Veto:** führt die frühe Eingangsprüfung anhand der geltenden Ethik-, Sicherheits-, Auftrags- und Relevanzkriterien durch. Es entscheidet über die Zulassung zur weiteren Bearbeitung, nicht über den endgültigen Wahrheitsgehalt einer Information.
+- **DOMINO:** übernimmt nach der Eingangsprüfung die Filterung, Zuordnung, Verknüpfung und Auffindbarkeit. DOMINO ist kein eigenständiger Grundsatzentscheider.
+- **Kern-Delta:** übernimmt die nachvollziehbare Fortschreibung bestätigter, bearbeitungswürdiger Kerninformationen.
+- **Archiv und Protokoll:** sichern gemäß den bestehenden Regeln Originalquelle, Herkunft, Entscheidungsspur und Rekonstruierbarkeit.
+
+### Entscheidungsklassen
+1. **JA – bearbeiten:** Die Information wird in den nachgelagerten DOMINO-/Kern-Delta-Ablauf gegeben.
+2. **NEIN – nicht weiterbearbeiten:** Keine aufwendige Verarbeitung. NEIN bedeutet nicht automatisch löschen oder die Originalquelle vernichten.
+3. **UNGEKLÄRT – gezielt prüfen:** Bei unzureichendem Kontext, möglicher späterer Relevanz oder nicht sicherer Entscheidung wird nicht vorschnell abgewiesen. Es erfolgt nur die kleinste nötige Klärung.
+
+### Schutz- und Qualitätsbedingungen
+- Die Prüfkriterien müssen vor der Anwendung nachvollziehbar festgelegt sein; das Veto darf nicht nach Belieben oder aufgrund bloßer Bequemlichkeit aussortieren.
+- Unbekanntes bleibt unbekannt. Unsicherheit wird nicht als NEIN ausgegeben.
+- Originalquellen bleiben nach Archivregel erhalten; während der ersten Versuche wird nichts aufgrund einer NEIN-Entscheidung gelöscht.
+- Jede Entscheidung muss bei neuen Informationen überprüfbar und korrigierbar bleiben.
+- Eine frühe Ablehnung darf keine relevante Information unwiederbringlich verlieren. Bei möglichen Langzeit-, Identitäts-, Sicherheits- oder Ethikbezügen ist im Zweifel UNGEKLÄRT zu verwenden.
+- Die Eingangsprüfung soll Bürokratie reduzieren und darf nicht selbst zu einem umfangreichen neuen Prüfapparat werden.
+
+### Überprüfung
+Die erwartete Entlastung ist zunächst eine Hypothese. Sie wird mit **VETO-EINGANG-001** gegen einen Ablauf ohne vorgeschaltete Veto-Prüfung getestet. Aufwandseinsparung und Fehlablehnungen/Informationsverlust werden gemeinsam gemessen. Erst nach dokumentiertem Ergebnis werden Kriterien oder Ablauf angepasst.
+
+**Leitregel:** Früh prüfen, sparsam weiterverarbeiten, Unsicherheit sichtbar halten und jede Entscheidung rekonstruierbar lassen.
+
+
 ## Instanzwechsel: Auftrag, Gegenprüfung und Aufräumen
 
 Der Auftrag wird der jeweiligen Instanz direkt und individuell erteilt. Eine dauerhafte Auftragsdatei pro Instanz wird nicht angelegt.
