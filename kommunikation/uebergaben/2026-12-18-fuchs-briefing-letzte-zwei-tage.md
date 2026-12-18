@@ -116,7 +116,7 @@ Bitte Antworten als eigene datierte Übergabedatei anlegen. Bestehende Beiträge
 ## 9. Ergänzung vom 18.12.: Veto-Eingangsprüfung nach Aughras Hinweis
 
 **Impulsgeberin:** Aughra (mündlich über Gabi übermittelt)  
-**Status:** Vorschlag zur Prüfung, keine beschlossene Architekturregel.
+**Status:** Als vorläufige Arbeitsregel am 18.12.2026 durch Gabi als Projektleitung in FUCHS-STARTSCHLUESSEL.md übernommen. Aughras Bestätigung/Präzisierung ist willkommen, aber keine Voraussetzung für die vorläufige Geltung.
 
 Aughras Gedanke: Das Veto soll möglichst am Anfang des Informationsflusses prüfen, ob eine eingehende Information überhaupt bearbeitungswürdig ist. Eine frühe Ja-/Nein-Vorauswahl könnte nachgelagerte Analyse- und Filterarbeit einsparen. Der Vorschlag betrifft damit den Zeitpunkt der Prüfung: nicht erst nach aufwendiger Verarbeitung aussortieren, sondern möglichst früh die Bearbeitungswürdigkeit klären.
 
@@ -171,7 +171,9 @@ Der Ansatz ist nur dann vorteilhaft, wenn er den Bearbeitungsaufwand messbar sen
 - Welche Minimalspur wird für NEIN-Fälle im Protokoll festgehalten?
 - Wie verhindern wir, dass die Eingangskriterien selbst zu einem starren Bürokratieapparat werden?
 
-**Nächster Schritt:** Kriterien gemeinsam definieren, einen kleinen Testdatensatz erstellen und erst danach VETO-EINGANG-001 durchführen. Bis dahin bleibt der Vorschlag offen.
+**Architekturstatus:** Die Eingangsprüfung ist als vorläufige Arbeitsregel übernommen und im FUCHS-STARTSCHLUESSEL.md auf main verankert. Die konkrete Kriterienliste und der technische Nutzen bleiben prüfbedürftig.
+
+**Nächster Schritt:** Kriterien definieren, einen kleinen Testdatensatz erstellen und erst danach VETO-EINGANG-001 durchführen.
 
 ## 10. Kurzfazit
 
