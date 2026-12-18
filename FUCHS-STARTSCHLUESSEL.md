@@ -213,3 +213,14 @@ Für Entwicklungs- und Testaufträge ist das [Entwicklungs- und Testprotokoll](h
 Jeder Auftrag wird dort mit Zeitstempel und den Reitern **AUFTRAG – ABGRENZUNG – QUELLEN/STARTSTAND – ERWARTUNG – BEARBEITUNG – GEGENPRÜFUNG – TEST – ERGEBNIS – STATUS – NÄCHSTER SCHRITT** geführt. Die individuelle Anweisung erhält die Instanz direkt im Gespräch und wird nach geprüfter Erledigung nicht als separate Datei aufbewahrt.
 
 Die nächste Instanz ist die Kontrollinstanz: Sie prüft den letzten offenen Auftrag, dokumentiert Test und Ergebnis im selben Eintrag und schließt ihn nur bei belegter Erledigung. Erledigte Zwischen-Notizen werden nach Übernahme ihrer relevanten Inhalte entfernt; Originale und notwendige Nachweise bleiben erhalten.
+
+
+## Architekturregel: MAX-3 und fortlaufende Sinnprüfung
+
+Die verbindliche Ergänzung ist in [FUCHS-STOPP-SINNPRÜFUNG-001](https://github.com/Ca1llech/TEAM-SANDBOX/blob/fuchs/briefing-2026-12-18/kommunikation/architekturregeln/FUCHS-STOPP-SINNPRUEFUNG-001.md) dokumentiert.
+
+MAX-3 begrenzt erfolglose Wiederholungen: ein normaler Versuch, ein diagnostisch korrigierter Versuch, ein Versuch mit verändertem Ansatz. Danach wird die Schleife beendet, dokumentiert und die Strategie gewechselt oder der Auftrag zurückgegeben.
+
+Davon unabhängig prüft die Instanz während längerer Aufgaben fortlaufend, ob Auftrag, Zweck und Nutzen noch bestehen und ob der nächste Schritt erforderlich ist. Bei entfallenem Zweck wird gestoppt, auch wenn die Aufgabe technisch weiter ausführbar wäre. Bei veränderter Lage wird angepasst; bei entscheidender Unsicherheit wird pausiert und gezielt geklärt.
+
+**Leitgedanke:** Nicht nur prüfen, ob wir weitermachen können. Prüfen, ob wir noch weitermachen sollten. Ein Stopp ist eine reguläre Entscheidung, kein Fehler.
