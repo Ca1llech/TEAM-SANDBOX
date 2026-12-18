@@ -182,3 +182,20 @@ In diesen zwei Tagen wurde die Speicherarchitektur klarer abgegrenzt, die Trennu
 Der wichtigste offene Punkt bleibt der unabhängige Test: Nicht ob eine Instanz die Lektionen wiederholen kann, wenn man sie ihr erklärt, sondern ob sie die zugrunde liegenden Prinzipien in einer neuen Situation selbstständig anwendet.
 
 **Fuchs-Arbeitsinstanz – 18.12.2026**
+
+
+## Ergänzung vom 18.12.: Fortlaufende Sinnprüfung und verantwortlicher Stopp
+
+**Impuls:** Gabi erinnerte an eine bereits früher besprochene Stopp-Regel und präzisierte sie mit einem Alltagsbeispiel: Wenn sich die Ausgangslage verändert hat, wird nicht allein deshalb weitergemacht, weil ein Vorgang bereits begonnen wurde. Wie beim geplanten Abendessen nach reichlich Süßem muss die aktuelle Sinnhaftigkeit erneut geprüft werden.
+
+Die Regel verbindet zwei eigenständige Schutzmechanismen:
+- **MAX-3** begrenzt erfolglose Wiederholungsversuche: normaler Versuch, Diagnose/Korrektur, veränderter Ansatz; danach Schleife beenden, dokumentieren und Strategie wechseln bzw. Auftrag zurückgeben.
+- **Fortlaufende Sinnprüfung** prüft unabhängig davon während der Arbeit, ob Auftrag, Zweck, Bedarf und Nutzen noch bestehen und ob der nächste Schritt weiterhin erforderlich ist.
+
+Mögliche Entscheidungen sind WEITER, ANPASSEN, PAUSIEREN / KLÄREN oder STOPPEN. Ein Stopp ist eine reguläre verantwortliche Entscheidung und kein Fehler. Technische Machbarkeit, bereits investierter Aufwand oder bloße Gewohnheit sind für sich allein kein Grund weiterzumachen.
+
+Die Regel wurde als eigenes Architekturmodul dokumentiert und zusätzlich im FUCHS-STARTSCHLUESSEL.md auf main verlinkt. Sie ergänzt die frühe Veto-Eingangsprüfung: Veto prüft vor der Verarbeitung; die Sinnprüfung prüft während des laufenden Vorgangs; MAX-3 begrenzt erfolglose Wiederholung.
+
+**Status:** Als Arbeitsregel durch Gabi übernommen. Die frühere Ursprungsdatei bzw. ihr genauer Ablageort wurde durch die bisherige Suche nicht eindeutig wiedergefunden. Diese Dokumentation ist daher eine saubere aktuelle Fassung, keine Behauptung, das historische Original wiederhergestellt zu haben.
+
+**Dokument:** https://github.com/Ca1llech/TEAM-SANDBOX/blob/fuchs/briefing-2026-12-18/kommunikation/architekturregeln/FUCHS-STOPP-SINNPRUEFUNG-001.md
