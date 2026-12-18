@@ -34,3 +34,13 @@ VETO-EINGANG-001 vergleicht den bisherigen Ablauf ohne frühe Veto-Triage mit ei
 
 ### Ergebnis / Grenze
 Es wurde dokumentiert und strukturiert, nicht experimentell getestet. Kein Spareffekt und keine Verbesserung sind bislang nachgewiesen. Die Änderung liegt ausschließlich auf dem Arbeitsbranch `fuchs/briefing-2026-12-18`; `main` wurde nicht verändert.
+
+
+## Ergänzung: MAX-3 und fortlaufende Sinnprüfung
+
+Gabi erinnerte an eine frühere Stopp-Regel und präzisierte, dass nicht nur nach drei erfolglosen Versuchen beendet werden soll. Auch bei grundsätzlich erfolgreicher Bearbeitung ist fortlaufend zu prüfen, ob Auftrag, Zweck und Nutzen noch bestehen.
+
+MAX-3 begrenzt Wiederholungen (normaler Versuch, Diagnose/Korrektur, geänderter Ansatz). Die Sinnprüfung ist davon unabhängig und kann jederzeit zu WEITER, ANPASSEN, PAUSIEREN / KLÄREN oder STOPPEN führen. Ein Stopp ist kein Fehler. Maßgeblich ist nicht, ob die Arbeit technisch fortgesetzt werden kann, sondern ob sie noch sinnvoll ist.
+
+Die aktuelle Regel ist hier dokumentiert: https://github.com/Ca1llech/TEAM-SANDBOX/blob/fuchs/briefing-2026-12-18/kommunikation/architekturregeln/FUCHS-STOPP-SINNPRUEFUNG-001.md
+Sie wurde zusätzlich im FUCHS-STARTSCHLUESSEL.md auf main verlinkt. Die historische Ursprungsdatei wurde bislang nicht sicher identifiziert; diese Fassung ist eine neue, nachvollziehbare Konsolidierung.
