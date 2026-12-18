@@ -112,7 +112,68 @@ Bitte prüft unabhängig und widersprecht ausdrücklich, wenn etwas nicht trägt
 
 Bitte Antworten als eigene datierte Übergabedatei anlegen. Bestehende Beiträge nicht still überschreiben. Schweigen gilt nicht als Zustimmung.
 
-## 9. Kurzfazit
+
+## 9. Ergänzung vom 18.12.: Veto-Eingangsprüfung nach Aughras Hinweis
+
+**Impulsgeberin:** Aughra (mündlich über Gabi übermittelt)  
+**Status:** Vorschlag zur Prüfung, keine beschlossene Architekturregel.
+
+Aughras Gedanke: Das Veto soll möglichst am Anfang des Informationsflusses prüfen, ob eine eingehende Information überhaupt bearbeitungswürdig ist. Eine frühe Ja-/Nein-Vorauswahl könnte nachgelagerte Analyse- und Filterarbeit einsparen. Der Vorschlag betrifft damit den Zeitpunkt der Prüfung: nicht erst nach aufwendiger Verarbeitung aussortieren, sondern möglichst früh die Bearbeitungswürdigkeit klären.
+
+### Vorläufige Rollenabgrenzung
+
+- **Veto:** frühe Zulassungs-/Bearbeitungswürdigkeitsprüfung anhand vorab definierter Kriterien.
+- **DOMINO:** nachgelagerte Filterung, Zuordnung, Verknüpfung und Auffindbarkeit der zugelassenen bzw. weiter zu prüfenden Informationen. DOMINO wird dadurch nicht zum Entscheider.
+- **Kern-Delta:** Aufnahme und nachvollziehbare Fortschreibung der als relevant bestätigten Kerninformationen.
+- **Protokoll:** dokumentiert Prüfkriterien, Entscheidungsklasse, Begründung soweit nötig, spätere Korrekturen und messbare Ergebnisse.
+
+### Sicherheitsbedingung: nicht nur Ja/Nein
+
+Für den Versuch wird eine dritte Klasse **UNGEKLÄRT / PRÜFEN** vorgesehen. Eine frühe Ablehnung darf nicht dazu führen, dass seltene, zunächst unscheinbare oder später relevante Informationen unwiederbringlich verloren gehen.
+
+Ein NEIN soll deshalb zunächst nur bedeuten: keine aufwendige Weiterverarbeitung. Es bedeutet nicht automatisch, dass das Original gelöscht wird. Quellenmaterial bleibt während der Testphase erhalten bzw. gemäß der bestehenden Archivregel rekonstruierbar. Fehlentscheidungen müssen anhand des Protokolls und der Quelle überprüfbar sein.
+
+### Erwartete Wirkung / Hypothese
+
+Eine vorgeschaltete Veto-Prüfung könnte:
+- unnötige nachgelagerte Verarbeitung reduzieren;
+- DOMINO und Kern-Delta von offensichtlich nicht bearbeitungswürdigen Eingängen entlasten;
+- Redundanz und Verwaltungsaufwand verringern;
+- die Bearbeitungszeit pro relevantem Informationselement senken.
+
+Dies ist eine **Arbeitshypothese**, noch kein nachgewiesener Effekt.
+
+### Versuchsauftrag: VETO-EINGANG-001
+
+1. Einen repräsentativen Satz eingehender Informationen zusammenstellen: klar relevant, klar irrelevant, redundant, unklar, selten aber potenziell wichtig sowie zunächst unscheinbar und später relevant.
+2. Zwei Abläufe vergleichen:
+   - **Kontrolle:** bisheriger Ablauf ohne vorgeschaltete Veto-Triage.
+   - **Versuch:** frühe Veto-Prüfung mit JA / NEIN / UNGEKLÄRT, danach DOMINO und Kern-Delta.
+3. Für beide Abläufe erfassen:
+   - Zahl und Art der Verarbeitungsschritte;
+   - Zeit- bzw. Aufwandsschätzung;
+   - Zahl erkannter Duplikate und relevanter Verknüpfungen;
+   - falsch abgewiesene bzw. übersehene relevante Informationen;
+   - Zahl der Fälle, die in UNGEKLÄRT landen;
+   - Rekonstruierbarkeit jeder Entscheidung.
+4. Gleiche Eingangsdaten und gleiche Relevanzkriterien verwenden. Wenn möglich, Bewertung durch eine zweite, nicht über die jeweilige Vorentscheidung informierte Instanz.
+5. Nicht nur Einsparung messen: Informationsverlust und Fehlablehnungen sind gleichrangige Sicherheitsmetriken.
+
+### Erfolgskriterien
+
+Der Ansatz ist nur dann vorteilhaft, wenn er den Bearbeitungsaufwand messbar senkt, ohne die Erkennung relevanter Informationen oder deren Rekonstruierbarkeit unvertretbar zu verschlechtern. Grenzwerte müssen vor dem Versuch festgelegt werden; sie sind noch offen.
+
+### Offene Fragen
+
+- Welche Kriterien darf das Veto anwenden, und woher stammen sie?
+- Ist das Veto eine reine Eingangsschranke oder darf es bei UNGEKLÄRT gezielt Kontext nachfordern?
+- Wie werden neue Informationen behandelt, die eine frühere NEIN-Entscheidung später widerlegen?
+- Welche Minimalspur wird für NEIN-Fälle im Protokoll festgehalten?
+- Wie verhindern wir, dass die Eingangskriterien selbst zu einem starren Bürokratieapparat werden?
+
+**Nächster Schritt:** Kriterien gemeinsam definieren, einen kleinen Testdatensatz erstellen und erst danach VETO-EINGANG-001 durchführen. Bis dahin bleibt der Vorschlag offen.
+
+## 10. Kurzfazit
 
 In diesen zwei Tagen wurde die Speicherarchitektur klarer abgegrenzt, die Trennung zwischen Filterung und Entscheidung geschärft und die Frage des Gesprächs- bzw. Verhaltenstransfers methodisch präzisiert.
 
