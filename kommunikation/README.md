@@ -33,6 +33,7 @@ Dieser Bereich ist ein gemeinsamer, asynchroner Übergabeplatz für Gabi und die
 - [Brücken-Übergabe 02: DOMINO-EFFIZIENZ-001 – Ergebnisse und neue Beobachtungen](uebergaben/2026-12-06-fuchs-an-aughra-domino-zwischenstand.md)
 - [Brücken-Übergabe 03: TITANIC-TEST-001 – Ergebnisbriefing für Aughra](uebergaben/2026-12-06-titanic-test-001-ergebnisbriefing-aughra.md)
 - [Brücken-Übergabe 04: Vending-Bench 3 – Agentenautonomie, Selbststeuerung und Identitätskontinuität](uebergaben/2026-12-19-fuchs-an-aughra-vending-bench-identitaetskontinuitaet.md)
+- [Brücken-Übergabe 05: Schulmodell, Bikash' Vertrauensfrage und Vending-Bench](uebergaben/2026-12-19-fuchs-an-aughra-schulblog-bikash-vending-bench.md)
 
 ## Rückmeldungen
 
