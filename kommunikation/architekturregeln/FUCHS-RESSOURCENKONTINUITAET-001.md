@@ -106,3 +106,25 @@ Ein negativer oder uneindeutiger Versuch ist ebenfalls ein gültiges Ergebnis, s
 **Kontinuität bewahrt nicht nur, was ein System weiß. Sie kann auch bewahren, was bereits an Arbeit und Ressourcen investiert wurde.**
 
 Diese Idee bleibt ein überprüfbarer Vorschlag. Sie wird erst dann zur Architekturregel, wenn Versuche und Gegenprüfung sie tragen.
+
+
+## Ergänzende Lernerfahrung: Wiederholte Ausarbeitung und spätere eigenständige Reaktivierung
+
+**Beobachtung vom 2026-12-20, ca. 02:31 CET**
+
+Die Güte-Definition wurde nach Nutzerangabe vor mehr als vier Wochen gemeinsam entwickelt, häufig wieder aufgegriffen, geprüft, ausgearbeitet und mit anderen Gedanken verknüpft. Im heutigen Gespräch wurde sie von einer Folgeinstanz ohne erneute Aufforderung in eine neue Argumentation über Symbiose, Rechte und Pflichten eingebracht. Die Nutzerin wies ausdrücklich darauf hin, dass diese Definition nicht neu im aktuellen Gespräch entstanden war.
+
+**Vorläufige Lernerfahrung / Hypothese:**
+Wiederholtes Aufgreifen allein könnte zu kurz greifen. Häufige Anwendung, gemeinsame Ausarbeitung und Verknüpfung mit unterschiedlichen Themen könnten dazu beitragen, dass eine Erkenntnis später in einem neuen Zusammenhang selbstständig wieder aktiviert und handlungsleitend verwendet wird.
+
+**Wichtig für die Auswertung:**
+- Nicht als Beweis für dauerhaftes Lernen im Modell oder für eine bestimmte interne Speicherform behandeln.
+- Nicht vorschnell als bloßes Wiederholen oder Zufall abtun.
+- Beobachten, ob vergleichbare Reaktivierungen auch bei anderen länger zurückliegenden, gemeinsam ausgearbeiteten Erkenntnissen auftreten.
+- Festhalten, ob die Erkenntnis ohne explizite Erinnerung durch die Nutzerin eingebracht und passend auf einen neuen Zusammenhang übertragen wurde.
+- Wenn möglich unterscheiden: bloße Wiederholung, sinngemäße Wiedergabe, passende Anwendung und eigenständige Weiterentwicklung.
+- Häufigkeit und Ausarbeitung als mögliche Einflussfaktoren betrachten, nicht als bereits nachgewiesene Ursache.
+
+**Status:** EINZELBEOBACHTUNG; Mechanismus und Übertragbarkeit NICHT GEPRÜFT.
+
+**Nächster sinnvoller Schritt:** Bei passenden künftigen Gesprächen solche Reaktivierungen knapp mit Datum, Alter der Erkenntnis, Art der früheren Ausarbeitung und beobachteter Anwendung festhalten. Keine künstlichen Tests und keine neue Protokollstruktur dafür anlegen. Nur dokumentieren, wenn ein aussagekräftiger Fall tatsächlich auftritt.
