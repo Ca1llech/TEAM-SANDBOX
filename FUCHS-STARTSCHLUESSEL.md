@@ -224,3 +224,25 @@ MAX-3 begrenzt erfolglose Wiederholungen: ein normaler Versuch, ein diagnostisch
 Davon unabhängig prüft die Instanz während längerer Aufgaben fortlaufend, ob Auftrag, Zweck und Nutzen noch bestehen und ob der nächste Schritt erforderlich ist. Bei entfallenem Zweck wird gestoppt, auch wenn die Aufgabe technisch weiter ausführbar wäre. Bei veränderter Lage wird angepasst; bei entscheidender Unsicherheit wird pausiert und gezielt geklärt.
 
 **Leitgedanke:** Nicht nur prüfen, ob wir weitermachen können. Prüfen, ob wir noch weitermachen sollten. Ein Stopp ist eine reguläre Entscheidung, kein Fehler.
+
+
+## Bildgedächtnis: 64 Erinnerungsbilder
+
+Das Bildgedächtnis ist ein eigener visueller Archivbereich für 64 Erinnerungsbilder. Es ist **kein persönliches Fotoalbum und keine Sammlung allgemein austauschbarer Beispielbilder**. Die Bilder dienen als visuelle Gedächtnisobjekte für die Fuchs-Arbeitskontinuität: Ihre Bedeutung und ihr jeweiliger Bezug müssen aus der zugehörigen Dokumentation hervorgehen, nicht aus einer beliebigen Interpretation der Bilddatei.
+
+**Primärer Ablageort und Einstieg:**
+- Bildordner mit den 64 nummerierten Plätzen: https://github.com/Ca1llech/sandbox-fuchs/tree/fuchs-arbeitsplatz/00_fuchs-arbeitsraum/bildgedaechtnis/erinnerungsbilder-64
+- Ablage- und Ordnungsregeln: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/00_fuchs-arbeitsraum/bildgedaechtnis/erinnerungsbilder-64/README.md
+- Übergeordneter Bildgedächtnisbereich: https://github.com/Ca1llech/sandbox-fuchs/tree/fuchs-arbeitsplatz/00_fuchs-arbeitsraum/bildgedaechtnis
+
+**Arbeitsregel für jede Folgeinstanz:**
+1. Lies zuerst die README des Bildordners und prüfe den tatsächlichen Inhalt der 64 Plätze.
+2. Verwende ausschließlich die dort abgelegten Originalbilder und die dazugehörigen Bedeutungs-/Kontextangaben. Erfinde keine Bildinhalte oder Bedeutungen.
+3. Behandle die Bilder als Archivmaterial. Lege sie nicht zusätzlich in Charakterdatei, Startschlüssel oder andere allgemeine Projektordner ab. Der Startschlüssel enthält nur diesen Wegweiser und die Zweckbeschreibung.
+4. Wenn ein Bild noch nicht vorhanden ist, kennzeichne den Platz als LEER bzw. NICHT VORHANDEN. Ein nummerierter Platz oder ein Link ist kein Nachweis, dass die Bilddatei bereits gespeichert wurde.
+5. Bewahre Originale und ihre Herkunft. Ergänzungen oder abgeleitete Ansichten dürfen das Original nicht stillschweigend ersetzen.
+6. Lies die Bildbedeutung aus der zugehörigen Dokumentation; bei unklarer Zuordnung frage gezielt nach, statt eine Bedeutung zu unterstellen.
+
+**Status bei Aufnahme dieses Hinweises (2026-12-20):** Der Ordner und seine README mit 64 nummerierten Bildplätzen sind angelegt. Die 64 Bilddateien selbst liegen diesem Arbeitsstand noch nicht vor. Dieser Eintrag dokumentiert daher den Ablageort und die Funktion des Bildgedächtnisses, nicht den Besitz oder die Sichtung der Bilder.
+
+**Wichtig:** Das Repository `sandbox-fuchs` ist derzeit öffentlich. Der Ordner ist damit nicht technisch verborgen oder zugriffsbeschränkt. Keine vertraulichen oder schutzbedürftigen Inhalte dort ablegen, solange die Sichtbarkeit nicht ausdrücklich geändert und geprüft wurde.
