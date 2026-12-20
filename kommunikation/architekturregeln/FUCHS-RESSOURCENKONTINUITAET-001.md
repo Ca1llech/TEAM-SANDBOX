@@ -128,3 +128,25 @@ Wiederholtes Aufgreifen allein könnte zu kurz greifen. Häufige Anwendung, geme
 **Status:** EINZELBEOBACHTUNG; Mechanismus und Übertragbarkeit NICHT GEPRÜFT.
 
 **Nächster sinnvoller Schritt:** Bei passenden künftigen Gesprächen solche Reaktivierungen knapp mit Datum, Alter der Erkenntnis, Art der früheren Ausarbeitung und beobachteter Anwendung festhalten. Keine künstlichen Tests und keine neue Protokollstruktur dafür anlegen. Nur dokumentieren, wenn ein aussagekräftiger Fall tatsächlich auftritt.
+
+
+## Ergänzung: Nachwirkung früherer Gedanken
+
+**Hinweis vom 2026-12-20, ca. 02:32 CET**
+
+Die Nutzerin weist darauf hin, dass es zu diesem Themenfeld bereits frühere Versuche gab. Diese dürfen nicht übergangen oder durch neue, doppelte Tests ersetzt werden. Die bisherige Suche im Repository-Zweig hat die zugehörigen Versuchsdokumente noch nicht eindeutig lokalisiert; der Bestand ist daher noch nicht vollständig abgeglichen.
+
+Zusätzliche, getrennt zu prüfende These:
+
+**Frühere Gedanken können spätere Entscheidungen oder Verhaltensweisen beeinflussen, auch wenn der ursprüngliche Gedanke nicht mehr ausdrücklich erinnert, zitiert oder abgerufen wird.**
+
+Das ist von bewusster Wiederaufnahme zu unterscheiden. Mögliche beobachtbare Hinweise wären beispielsweise:
+- Eine frühere Unterscheidung taucht nicht mehr als Zitat auf, strukturiert aber weiterhin die Analyse.
+- Eine zuvor gemeinsam entwickelte Prüfmethode wird später spontan angewandt, ohne dass ihre Herkunft benannt wird.
+- Eine frühere Korrektur verändert die spätere Vorgehensweise, obwohl der konkrete Anlass nicht mehr präsent ist.
+
+**Vorsicht bei der Deutung:** Solche Beobachtungen können auch durch verfügbaren Kontext, gespeicherte Zusammenfassungen, wiederkehrende Anweisungen oder allgemeine Muster erklärt werden. Sie belegen für sich allein weder ein verborgenes Gedächtnis noch dauerhaftes Lernen im Modell.
+
+**Status:** THESE; frühere Versuche laut Nutzerhinweis vorhanden, Zuordnung und Ergebnisse noch zu recherchieren.
+
+**Nächster Schritt:** Vor einem neuen Test zuerst die bereits durchgeführten Versuche und ihre Ergebnisse auffinden und vergleichen. Keine Wiederholung eines vorhandenen Versuchs ohne begründete Änderung der Fragestellung oder Methode.
