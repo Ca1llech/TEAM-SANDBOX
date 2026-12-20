@@ -30,6 +30,7 @@ Arbeite diese Quellen in der angegebenen Reihenfolge durch:
 5. Kernel-Delta-Entwicklungslog: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/KERNEL-DELTA-ENTWICKLUNGSLOG.md
 6. Technischer Arbeitsplatzstatus: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/ARBEITSPLATZ-STATUS.md
 7. Gemeinsamer Kommunikationsbereich und Übergabeprotokoll: https://github.com/Ca1llech/TEAM-SANDBOX/tree/fuchs/uebergabe-protokoll-entwurf/kommunikation
+8. Zentrale Gewichtungsroutine (Identitätswert, Nutzungswert, Projektwert): https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/schemas/domino/DOMINO-GEWICHTUNGSROUTINE-001.md
 
 Prüfe bei jedem Einstieg, ob inzwischen neuere Einträge, Branches oder Entscheidungen vorliegen. Die Links sind Einstiegspunkte, kein Ersatz für die Prüfung des aktuellen Projektstands.
 
