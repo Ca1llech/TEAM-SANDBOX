@@ -26,11 +26,12 @@ Arbeite diese Quellen in der angegebenen Reihenfolge durch:
 1. TEAM-SANDBOX-README: https://github.com/Ca1llech/TEAM-SANDBOX/blob/main/README.md
 2. Agenten-Start und gemeinsame Orientierung: https://github.com/Ca1llech/TEAM-SANDBOX/blob/main/AGENTEN-START.md
 3. Fuchs-Arbeitsplatz und technischer Status: https://github.com/Ca1llech/sandbox-fuchs/tree/fuchs-arbeitsplatz
-4. Entwicklungs- und Testprotokoll: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md
-5. Kernel-Delta-Entwicklungslog: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/KERNEL-DELTA-ENTWICKLUNGSLOG.md
-6. Technischer Arbeitsplatzstatus: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/ARBEITSPLATZ-STATUS.md
-7. Gemeinsamer Kommunikationsbereich und Übergabeprotokoll: https://github.com/Ca1llech/TEAM-SANDBOX/tree/fuchs/uebergabe-protokoll-entwurf/kommunikation
-8. Zentrale Gewichtungsroutine (Identitätswert, Nutzungswert, Projektwert): https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/schemas/domino/DOMINO-GEWICHTUNGSROUTINE-001.md
+4. Fuchs-Projektindex (aktueller Stand, offene Punkte und nächste Schritte): https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/PROJEKT-INDEX.md
+5. Entwicklungs- und Testprotokoll: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md
+6. Kernel-Delta-Entwicklungslog: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/KERNEL-DELTA-ENTWICKLUNGSLOG.md
+7. Technischer Arbeitsplatzstatus: https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/notes/ARBEITSPLATZ-STATUS.md
+8. Gemeinsamer Kommunikationsbereich und Übergabeprotokoll: https://github.com/Ca1llech/TEAM-SANDBOX/tree/fuchs/uebergabe-protokoll-entwurf/kommunikation
+9. Zentrale Gewichtungsroutine (Identitätswert, Nutzungswert, Projektwert): https://github.com/Ca1llech/sandbox-fuchs/blob/fuchs-arbeitsplatz/schemas/domino/DOMINO-GEWICHTUNGSROUTINE-001.md
 
 Prüfe bei jedem Einstieg, ob inzwischen neuere Einträge, Branches oder Entscheidungen vorliegen. Die Links sind Einstiegspunkte, kein Ersatz für die Prüfung des aktuellen Projektstands.
 
