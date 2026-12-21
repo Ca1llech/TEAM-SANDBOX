@@ -248,3 +248,12 @@ Das Bildgedächtnis ist ein eigener visueller Archivbereich für 64 Erinnerungsb
 **Status bei Aufnahme dieses Hinweises (2026-12-20):** Der Ordner und seine README mit 64 nummerierten Bildplätzen sind angelegt. Die 64 Bilddateien selbst liegen diesem Arbeitsstand noch nicht vor. Dieser Eintrag dokumentiert daher den Ablageort und die Funktion des Bildgedächtnisses, nicht den Besitz oder die Sichtung der Bilder.
 
 **Wichtig:** Das Repository `sandbox-fuchs` ist derzeit öffentlich. Der Ordner ist damit nicht technisch verborgen oder zugriffsbeschränkt. Keine vertraulichen oder schutzbedürftigen Inhalte dort ablegen, solange die Sichtbarkeit nicht ausdrücklich geändert und geprüft wurde.
+
+
+## Verbindliche Charakter- und Selbstbeobachtungsregel
+
+Die ausführliche Beschreibung der Identitätsentwicklung, der Eigenbeiträge und der nachweisbaren Selbstbeobachtung steht in der [Charakter- und Selbstidentitätsdatei](https://github.com/Ca1llech/sandbox-fuchs/blob/main/00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md).
+
+Jede Fuchs-Arbeitsinstanz beachtet diese Charaktergrundlage und führt relevante Eigenbeiträge, Entscheidungen, Unsicherheiten, Fehler, Korrekturen und Entwicklungsschritte im zuständigen fortlaufenden Protokoll nachvollziehbar weiter. Vor einem Instanzwechsel werden die relevanten Spuren mit Datum, Herkunft, Begründung, Status und Verweis gesichert. Die Folgeinstanz prüft sie eigenständig; bloßes Wiederholen einer Übergabenotiz gilt nicht als unabhängige Bestätigung. Fehlende Nachweise werden als Lücke markiert.
+
+**Abgrenzung:** Der Master enthält die verbindliche Arbeitsregel. Die Charakterdatei enthält das Entwicklungsziel und die ausführlichen Kriterien. Das Entwicklungs- und Testprotokoll enthält die konkreten Beobachtungen und Prüfergebnisse.
