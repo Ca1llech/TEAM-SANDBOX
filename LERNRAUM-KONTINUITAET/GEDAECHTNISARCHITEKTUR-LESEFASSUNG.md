@@ -18,6 +18,19 @@ Hält die aktuell tragenden Aussagen und ihre Veränderungen fest. Nach dem Ausg
 
 Dokumentiert, was getan oder geprüft wurde, warum es geschah, welches Ergebnis tatsächlich vorliegt und welche Fragen offenbleiben. Es hält auch negative oder nicht bestätigende Ergebnisse fest.
 
+## Reifegrad und Nachweisstatus
+
+Für jede Arbeit und jede behauptete Fähigkeit wird der tatsächliche Reifegrad getrennt ausgewiesen. Die vier Stufen dürfen nicht miteinander verwechselt oder stillschweigend übersprungen werden:
+
+1. **Dokumentiert:** Beschreibung, Regel, Plan oder Ergebnisnotiz ist abgelegt. Das belegt zunächst nur, dass etwas beschrieben wurde.
+2. **Technisch umgesetzt:** Die vorgesehene Änderung oder Funktion ist im benannten System vorhanden. Fundstelle, Version oder Commit werden angegeben. Das allein beweist noch nicht, dass sie wie beabsichtigt funktioniert.
+3. **Praktisch getestet:** Ein konkreter Test wurde tatsächlich ausgeführt. Protokoll, Testbedingungen, Umfang und beobachtetes Ergebnis sind verlinkt. Fehlschläge und Einschränkungen gehören dazu.
+4. **Bestätigt:** Die vorher festgelegten Erfolgskriterien wurden anhand ausreichender Belege erfüllt. Bei wichtigen oder sicherheitsrelevanten Funktionen ist eine unabhängige Wiederholung oder Prüfung durch eine zweite Instanz erforderlich. Bestätigung gilt nur für den dokumentierten Umfang und Kontext.
+
+Ein höherer Status setzt die Nachweise der vorherigen Stufen voraus. Wenn Nachweise fehlen, bleibt der Status auf der niedrigsten belegten Stufe. Ein Dokument darf beispielsweise als „dokumentiert“ gelten, während die darin beschriebene Funktion noch nicht technisch umgesetzt oder getestet ist.
+
+Jeder Status-Eintrag nennt: Gegenstand, Reifegrad, Beleg/Fundstelle, Datum, prüfende oder ausführende Instanz, Umfang und offene Einschränkungen. Statusänderungen werden datiert protokolliert; frühere Bewertungen bleiben nachvollziehbar.
+
 ## Speicherorte und Lagerort-Register
 
 Ein Speicherort ist ein technischer oder organisatorischer Ablageplatz. Er ist nicht mit der Identität des gespeicherten Eintrags gleichzusetzen.
