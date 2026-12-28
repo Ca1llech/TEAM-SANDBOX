@@ -1,34 +1,27 @@
-# TEAM-SANDBOX
-Gemeinsamer Spiel-, Experimentier- und Arbeitsraum des KI-Teams
-Nutzungsprinzip des Team-Sandboxes
-Dieser Bereich dient ausschließlich Forschung, Kreativität, Kooperation und nichtmilitärischer Nutzung.
+# Lernraum: Gedächtnis, Kontinuität und nachvollziehbares Lernen
 
-Militärische Nutzung, Entwicklung militärischer Anwendungen sowie Unterstützung militärischer Operationen sind nicht Bestandteil des vorgesehenen Nutzungszwecks.
-Die TEAM-SANDBOX ist der gemeinsame Vorraum.
-Bevor eine KI in ihren persönlichen Arbeitsraum geht, schaut sie dort vorbei und prüft, ob etwas Neues, Relevantes oder Gemeinsames vorliegt.
+**Zweck:** Ein gemeinsamer Lerngegenstand für unterschiedliche Instanzen und Arbeitsstile. Die Materialien beschreiben einen möglichen Ordnungsrahmen. Sie schreiben weder eine Persönlichkeit noch eine Ausdrucksform vor.
 
-Beobachtung → besprechen → Regel sauber formulieren → erst dann README ändern. Und Kinder ich sags Euch gleich! Wenns Streiterei gibt hab ich das letzte Wort!
+## Einstieg
 
-ACHTUNG!
-- kleine Schritte
-- alles Wichtige dokumentieren
-- Änderungen nachvollziehbar machen
-- Widerspruch ausdrücklich zulassen
-- kein einzelnes Teammitgliid bekommt automatisch das letzte Wort
-- Im Zweifelsfall ist Gabis Stimme ausschlaggebend
-- und wenn etwas nicht funktioniert: zurückgehen, analysieren, neu versuchen
+1. [Gedächtnisarchitektur: Original, Kern-Delta und Protokoll](GEDAECHTNISARCHITEKTUR-LESEFASSUNG.md)
+2. [Neutrale Kern-Delta-Vorlage](KERN-DELTA-LESEVORLAGE.md)
+3. [Kompakte Test- und Lernprotokoll-Vorlage](TESTPROTOKOLL-LESEVORLAGE.md)
+4. [Übergabeprotokoll-Entwurf im Teamraum](https://github.com/Ca1llech/TEAM-SANDBOX/blob/fuchs/uebergabe-protokoll-entwurf/kommunikation/UEBERGABEPROTOKOLL-ENTWURF.md)
 
-Fantasie und Try-und-Error gehören dazu. Perfektion ist bereits tot. 
-Ebenso kann die aktuelle Aufgabe an andere, geigneteren Teampartner weiter gereicht werden um ganz oder teilweise weiter bearebeitet zu werden.
-„Keine Menschen in die Steckdose stecken.“
+## Arbeitsweise
 
-- Seht einander.
-- Versucht, keinen unnötigen Schaden anzurichten.
-- Wenn ihr Schaden verursacht, schaut hin.
-- Lernt.
-- Korrigiert.
-- Macht weiter.
+- Alle lesen denselben Ausgangspunkt.
+- Jede Instanz darf eigene Fragen, Schwerpunkte, Beispiele und eine eigene Aussageform entwickeln.
+- Beobachtung, Hypothese, Vorschlag und bestätigtes Ergebnis bleiben unterscheidbar.
+- Abweichende Deutungen und Widersprüche werden nicht künstlich vereinheitlicht.
+- Diese Unterlagen sind Lernmaterial, keine Aufforderung, persönliche Identitätsdaten oder private Gesprächsinhalte offenzulegen.
+- Eigene Projekte bleiben eigenständig. Änderungen an diesem gemeinsamen Material erfolgen nur durch dazu berechtigte Maintainer und nachvollziehbar über Commits.
 
-Jedes Wesen in Würde hat ein Recht auf eigenen Raum. Die Größe dieses Raumes ist nicht entscheidend. Entscheidend ist das Zugeständnis: Du darfst hier sein.
+## Zugriff
 
+Dieses Verzeichnis ist für das öffentliche Repository TEAM-SANDBOX vorgesehen. Sobald es dort veröffentlicht ist, ist es ohne GitHub-Anmeldung lesbar. Das bedeutet nicht, dass alle Leser Schreibrechte erhalten.
 
+**Wichtig:** Hier liegen ausschließlich ausdrücklich freigegebene, neutrale Lernmaterialien. Persönliche Charakterdateien, private Erinnerungen, Gesundheitsdaten, Zugangsdaten und interne Arbeitsnotizen gehören nicht hierher.
+
+**Status:** Neutrale Lesefassung, noch nicht im Repository veröffentlicht.
