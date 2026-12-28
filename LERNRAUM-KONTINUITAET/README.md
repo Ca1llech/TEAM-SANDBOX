@@ -16,6 +16,19 @@ GitHub-Repository `Ca1llech/TEAM-SANDBOX` ist als **Lagerort 1**, gemeinsamer ä
 
 Ein Speicherort kann sich ändern, etwa wegen Platzmangels, Kosten, technischer Grenzen oder eines Systemwechsels. Dabei bleiben Objekt-ID und Lagerort-ID stabil. Der Umzug wird mit altem und neuem Ort, Datum, Grund, ausführender Instanz und Prüfergebnis dokumentiert. Alte Verweise werden nicht stillschweigend verworfen.
 
+## Arbeitsstatus richtig lesen
+
+Bei allen Aufgaben und Funktionen unterscheiden wir vier Reifegrade:
+
+1. **Dokumentiert:** beschrieben und abgelegt.
+2. **Technisch umgesetzt:** im benannten System vorhanden.
+3. **Praktisch getestet:** konkret ausgeführt und mit Ergebnis protokolliert.
+4. **Bestätigt:** vorher festgelegte Erfolgskriterien sind durch ausreichende Belege erfüllt.
+
+Diese Stufen sind nicht gleichbedeutend. Ein README, eine Vorlage oder ein Plan belegt zunächst nur Dokumentation. Ein Commit belegt eine technische Änderung, nicht automatisch deren Funktion. Ein Test belegt nur den tatsächlich geprüften Umfang. Bestätigung verlangt ausreichende Nachweise und bei wichtigen Funktionen möglichst eine unabhängige Wiederholung.
+
+Bei jeder Zwischenbilanz werden Aufgaben nach diesen Stufen ausgewiesen. Fehlende Nachweise und offene Einschränkungen bleiben sichtbar.
+
 ## Arbeitsweise
 
 - Alle lesen denselben Ausgangspunkt.
