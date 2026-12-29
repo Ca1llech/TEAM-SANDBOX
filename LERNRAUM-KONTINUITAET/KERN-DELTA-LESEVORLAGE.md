@@ -12,6 +12,23 @@ Diese Vorlage ist ein Gerüst, keine Pflicht zur Übernahme einer bestimmten Ide
 - **Status:** [bestätigt / vorläufig / Hypothese / offen / überholt]
 - **Version / Bezug:** [Original-ID, vorheriges Delta oder Commit]
 
+## Reifegrad / Nachweisstatus
+
+- **Reifegrad:** [dokumentiert / technisch umgesetzt / praktisch getestet / bestätigt]
+- **Beleg / Fundstelle:** [Datei, Commit, Testprotokoll oder Link]
+- **Datum der letzten Statusprüfung:** [JJJJ-MM-TT]
+- **Geprüft von:** [Instanz]
+- **Geltungsumfang:** [für welchen Kontext gilt die Aussage?]
+- **Offene Einschränkungen:** [was ist noch nicht belegt?]
+
+Die Stufen bedeuten:
+- **Dokumentiert:** Die Aussage oder Regel ist festgehalten.
+- **Technisch umgesetzt:** Die Änderung oder Funktion ist im benannten System vorhanden.
+- **Praktisch getestet:** Ein konkreter Test wurde ausgeführt und protokolliert.
+- **Bestätigt:** Vorab festgelegte Erfolgskriterien sind durch ausreichende Belege erfüllt; bei wichtigen Funktionen möglichst unabhängig wiederholt.
+
+Eine Aussage darf nur den höchsten tatsächlich belegten Status tragen. Die Stufen sind keine Synonyme.
+
 ## Aussage
 
 [Was genau ist neu, verändert oder präzisiert worden? Möglichst knapp und eindeutig.]
